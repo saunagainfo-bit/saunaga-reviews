@@ -1,7 +1,7 @@
 {
   "name": "SAUNAGA",
   "rating": 4.9,
-  "userRatingCount": 52,
+  "userRatingCount": 54,
   "googleMapsUri": "https://maps.google.com/?cid=17147423292822958976&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "reviews": [
     {
@@ -14,15 +14,6 @@
       "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSTlJUUm1TMUpMTmxOc1pHNUdYMEppWkhvemJuYxAB!2m1!1s0x601d87007d1a0099:0xedf7e2a245f8b380"
     },
     {
-      "author": "三ツ石將嗣",
-      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjXeHFMQU9ezqanrCG98jKNNWphfTQRPaZ2RmWZq9AwNX_VPGCCk8w=s128-c0x00000000-cc-rp-mo",
-      "profile": "https://www.google.com/maps/contrib/109687954984491130508/reviews",
-      "rating": 5,
-      "time": "2026-11-14T09:56:51.493485436Z",
-      "text": "利用日は11/14の夕方。\n水風呂は14.8℃。\n\n人数限定のプライベートっぽいサウナで、おかげさまでゆったりサウナを楽しむことができました。貸出し枕で静かなサウナで体を横たえられるというのも貴重な体験。\n\n静かな雰囲気、落ち着いた設え。\n\nもともと麦茶とだし塩のサービスがあったのですが、最近お湯のサービスが始まって、温かく水分補給とミネラル補給ができました。\n\nそういえばポンチョの貸出しも開始したそう。\n\nだし塩、ポンチョは買いたいというひともいらっしゃるとか。\n\nまたよろしくお願いします。",
-      "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGWlNqUmhhVVJqY1RRdFJXdHhiM1ZNTVU1cVRIYxAB!2m1!1s0x601d87007d1a0099:0xedf7e2a245f8b380"
-    },
-    {
       "author": "Type0 MIKADO",
       "photo": "https://lh3.googleusercontent.com/a-/ALV-UjVSJQ6Twmg7SnxIP7NbEItGmcO3erqfKQPswsooknte2-uRA00TuQ=s128-c0x00000000-cc-rp-mo-ba6",
       "profile": "https://www.google.com/maps/contrib/100660068475788699567/reviews",
@@ -30,6 +21,15 @@
       "time": "2026-08-28T01:59:23.263541188Z",
       "text": "サウナ好きが作ったとよく分かるお店\nサウナオフ会などがよく開かれてそう",
       "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OTmJuQm9kVlZrVDFjdFQxTnROVFZ5ZEc5Nk5uYxAB!2m1!1s0x601d87007d1a0099:0xedf7e2a245f8b380"
+    },
+    {
+      "author": "三ツ石將嗣",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjXeHFMQU9ezqanrCG98jKNNWphfTQRPaZ2RmWZq9AwNX_VPGCCk8w=s128-c0x00000000-cc-rp-mo",
+      "profile": "https://www.google.com/maps/contrib/109687954984491130508/reviews",
+      "rating": 5,
+      "time": "2026-11-14T09:56:51.493485436Z",
+      "text": "利用日は11/14の夕方。\n水風呂は14.8℃。\n\n人数限定のプライベートっぽいサウナで、おかげさまでゆったりサウナを楽しむことができました。貸出し枕で静かなサウナで体を横たえられるというのも貴重な体験。\n\n静かな雰囲気、落ち着いた設え。\n\nもともと麦茶とだし塩のサービスがあったのですが、最近お湯のサービスが始まって、温かく水分補給とミネラル補給ができました。\n\nそういえばポンチョの貸出しも開始したそう。\n\nだし塩、ポンチョは買いたいというひともいらっしゃるとか。\n\nまたよろしくお願いします。",
+      "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGWlNqUmhhVVJqY1RRdFJXdHhiM1ZNTVU1cVRIYxAB!2m1!1s0x601d87007d1a0099:0xedf7e2a245f8b380"
     },
     {
       "author": "JR0GFM",
@@ -50,5 +50,5 @@
       "uri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kclRrRkJMVzVGVlRRMmIzZGFhRGsxV2pOM1VFRRAB!2m1!1s0x601d87007d1a0099:0xedf7e2a245f8b380"
     }
   ],
-  "fetchedAt": "2026-11-21T23:59:12.299Z"
+  "fetchedAt": "2026-12-04T15:28:00.515Z"
 }
